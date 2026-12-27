@@ -49,4 +49,9 @@ on fs
     mkdir /vendor/firmware_mnt
     mount vfat /dev/block/bootdevice/by-name/apnhlos /vendor/firmware_mnt ro
 
+    # Start TEE/KeyMint services before metadata/FBE decryption
+    start qseecomd
+    start keymint-qti
+    start gatekeeper-1-0
+
     export ANDROID_ROOT /system_root
