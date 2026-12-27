@@ -66,7 +66,8 @@ BOARD_KERNEL_CMDLINE :=  \
 	androidboot.hardware=qcom \
 	hardware=qcom \
 	androidboot.memcg=1 \
-	androidboot.usbcontroller=a600000.dwc3 \
+	androidboot.usbcontroller=4e00000.dwc3 \
+	androidboot.usb.dwc3_msm=4e00000.ssusb \
 	androidboot.init_fatal_panic=true \
 	androidboot.selinux=permissive \
 	loop.max_part=7
@@ -74,7 +75,7 @@ BOARD_KERNEL_CMDLINE :=  \
 # Kernel
 BOARD_BOOTIMG_HEADER_VERSION := 2
 BOARD_KERNEL_BASE := 0x00000000
-BOARD_KERNEL_CMDLINE := video=vfb:640x400,bpp=32,memsize=3072000 firmware_class.path=/vendor/firmware,/vendor/firmware_mnt/image,/efs/wifi printk.devkmsg=on bootconfig androidboot.hardware=qcom androidboot.memcg=1 androidboot.usbcontroller=4e00000.dwc3 loop.max_part=7
+BOARD_KERNEL_CMDLINE := video=vfb:640x400,bpp=32,memsize=3072000 firmware_class.path=/vendor/firmware,/vendor/firmware_mnt/image,/efs/wifi printk.devkmsg=on bootconfig androidboot.hardware=qcom androidboot.memcg=1 androidboot.usbcontroller=4e00000.dwc3 androidboot.usb.dwc3_msm=4e00000.ssusb loop.max_part=7
 BOARD_KERNEL_PAGESIZE := 4096
 BOARD_RAMDISK_OFFSET := 0x02000000
 BOARD_KERNEL_TAGS_OFFSET := 0x01e00000
